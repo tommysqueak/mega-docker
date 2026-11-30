@@ -8,7 +8,6 @@ Headless [MEGAcmd](https://github.com/meganz/MEGAcmd) Docker image - sync MEGA c
 - Ligtweight container - Debian slim base
 - Multi-arch (`amd64`/`arm64`)
 - Runs as an unprivileged user
-- MEGAcmd version pinned and checksum-verified at build
 
 ## Quickstart
 
@@ -56,7 +55,7 @@ This will exit mega-cmd setup, leaving mega-cmd to keep the folder in-sync with 
 
 ## Useful commands
 
-Open bash on the container:
+Open shell on the container:
 
 ```sh
 docker compose exec --user 1000 --env HOME=/home/mega megacmd sh  # your PUID if you changed it
